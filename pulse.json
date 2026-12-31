@@ -1,48 +1,48 @@
 {
-  "checked_at": "2026-12-31T03:16:24.233Z",
-  "run": "52892535439",
+  "checked_at": "2026-12-31T11:14:20.704Z",
+  "run": "52954458314",
   "all_ok": true,
   "results": [
     {
       "target": "site",
       "ok": true,
       "status": 200,
-      "latency_ms": 394,
+      "latency_ms": 365,
       "detail": null
     },
     {
       "target": "products",
       "ok": true,
       "status": 200,
-      "latency_ms": 226,
+      "latency_ms": 338,
       "detail": null
     },
     {
       "target": "api",
       "ok": true,
       "status": 200,
-      "latency_ms": 252,
+      "latency_ms": 284,
       "detail": null
     },
     {
       "target": "api_ready",
       "ok": true,
       "status": 200,
-      "latency_ms": 842,
+      "latency_ms": 861,
       "detail": null
     },
     {
       "target": "sign_in",
       "ok": true,
       "status": 200,
-      "latency_ms": 250,
+      "latency_ms": 249,
       "detail": null
     },
     {
       "target": "deck",
       "ok": true,
       "status": 200,
-      "latency_ms": 464,
+      "latency_ms": 426,
       "detail": null
     },
     {
